@@ -1,0 +1,138 @@
+/* 1. Reseta margens globais e garante 100% da altura da viewport */
+html, 
+body, 
+#root {
+  width: 100%;
+  height: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+/* 2. Aplica Flexbox no #root para centralizar na tela inteira */
+#root {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  background-color: #f1f5f9;
+}
+
+/* 3. Card da Calculadora */
+#container {
+  background: #ffffff;
+  padding: 2.5rem;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.01);
+  border: 1px solid #e2e8f0;
+  width: 90%;
+  max-width: 420px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Título de Alto Impacto */
+h1 {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #0f172a;
+  text-align: center;
+  line-height: 1.25;
+  margin-bottom: 0.4rem;
+  letter-spacing: -0.02em;
+}
+
+p {
+  text-align: center;
+  color: #64748b;
+  font-size: 0.95rem;
+  margin-bottom: 1.5rem;
+}
+
+/* Inputs de Nota */
+input[type="text"] {
+  width: 100%;
+  padding: 0.85rem 1rem;
+  background-color: #f8fafc;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 10px;
+  color: #1e293b;
+  font-size: 1rem;
+  outline: none;
+  transition: all 0.2s ease-in-out;
+  margin-bottom: 0.8rem;
+}
+
+input[type="text"]:focus {
+  background-color: #ffffff;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+/* Botão */
+button {
+  margin-top: 0.5rem;
+  padding: 0.9rem;
+  background-color: #2563eb;
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+button:hover {
+  background-color: #1d4ed8;
+}
+
+button:active {
+  transform: scale(0.99);
+}
+
+/* Mensagem de Erro */
+.message-error {
+  color: #dc2626;
+  background-color: #fef2f2;
+  border: 1px solid #fecaca;
+  padding: 0.6rem;
+  border-radius: 8px;
+  font-size: 0.875rem;
+  margin-top: 1rem;
+  margin-bottom: 0;
+}
+
+/* Card Visual da Média */
+.resultado-container {
+  margin-top: 1.8rem;
+  padding: 1.25rem;
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.resultado-container h2 {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #64748b;
+  margin-bottom: 0.3rem;
+}
+
+.resultado-container p {
+  margin-bottom: 0;
+  font-size: 1rem;
+  color: #475569;
+}
+
+.resultado-container strong {
+  display: block;
+  font-size: 2.2rem;
+  color: #2563eb;
+  font-weight: 800;
+  margin-top: 0.2rem;
+}
